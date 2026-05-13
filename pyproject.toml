@@ -1,0 +1,23 @@
+[project]
+name = "nexus-library"
+version = "1.0.0"
+description = "A professional local library management system."
+authors = [
+    { name = "Zachary", email = "zachary@example.com" }
+]
+dependencies = [
+    "Django>=3.1.1",
+    "asgiref==3.2.10",
+    "certifi==2020.6.20",
+    "dj-database-url==0.5.0",
+    "django-crispy-forms==1.9.2",
+    "gunicorn==20.0.4",
+    "pafy==0.5.5",
+    "pytz==2020.1",
+    "sqlparse==0.3.1",
+    "whitenoise==5.2.0",
+    "youtube-dl==2020.12.14",
+]
+
+[tool.setuptools]
+py-modules = ["z_launcher"]
